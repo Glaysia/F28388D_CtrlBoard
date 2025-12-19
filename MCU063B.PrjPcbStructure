@@ -1,0 +1,11 @@
+Record=TopLevelDocument|FileName=MCU063B_ADC.SchDoc|SheetNumber=4
+Record=NoMainPathDocument|SourceDocument=MCU063B_ADC.SchDoc|FileName=MCU063B_CoverSheet.SchDoc|SheetNumber=1
+Record=NoMainPathDocument|SourceDocument=MCU063B_ADC.SchDoc|FileName=MCU063B_Emulator.SchDoc|SheetNumber=9
+Record=NoMainPathDocument|SourceDocument=MCU063B_ADC.SchDoc|FileName=MCU063B_Emulator_interface.SchDoc|SheetNumber=10
+Record=NoMainPathDocument|SourceDocument=MCU063B_ADC.SchDoc|FileName=MCU063B_EtherCAT.SchDoc|SheetNumber=8
+Record=NoMainPathDocument|SourceDocument=MCU063B_ADC.SchDoc|FileName=MCU063B_EtherNET.SchDoc|SheetNumber=7
+Record=NoMainPathDocument|SourceDocument=MCU063B_ADC.SchDoc|FileName=MCU063B_EVM_Hardware.SchDoc|SheetNumber=11
+Record=NoMainPathDocument|SourceDocument=MCU063B_ADC.SchDoc|FileName=MCU063B_GPIO.SchDoc|SheetNumber=2
+Record=NoMainPathDocument|SourceDocument=MCU063B_ADC.SchDoc|FileName=MCU063B_Power.SchDoc|SheetNumber=5
+Record=NoMainPathDocument|SourceDocument=MCU063B_ADC.SchDoc|FileName=MCU063B_Support.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=MCU063B_ADC.SchDoc|FileName=MCU063B_USB.SchDoc|SheetNumber=6
